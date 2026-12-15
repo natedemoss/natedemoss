@@ -1,3 +1,1 @@
-junior in high school 
-
-email me at nate@natedemoss.dev
+junior in high school | openai open source program member
