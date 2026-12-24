@@ -1,1 +1,3 @@
-junior in high school | openai open source program member
+> junior in high school 
+> openai open source program member
+> founder @lorefen
